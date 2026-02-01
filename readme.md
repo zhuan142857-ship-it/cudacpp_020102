@@ -1,0 +1,1 @@
+用nvcc编译。nvcc环境搭建不复杂，直接跟着ai就做行了。然后nvcc c.cpp。命令行运行a.exe就可以了。
